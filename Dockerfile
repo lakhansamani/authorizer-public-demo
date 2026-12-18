@@ -1,9 +1,5 @@
 # Base runs as USER authorizer (uid 1000). For SQLite, ensure mounted /data is writable by that user.
-# Pinned to the 2.4.0 release candidate because it is the first published
-# image with the current CLI flag surface (--url, --mcp-enabled,
-# --enable-client-id-metadata-document, --enable-dynamic-client-registration,
-# --oauth2-1-strict, --enable-org-discovery, --disable-totp-login/-webauthn-mfa/
-# -email-otp/-sms-otp/-mfa). Re-pin to the stable 2.4.0 tag once it ships.
+# Pinned to an exact Authorizer release; bumped to each new release.
 # Every flag the server exposes is wired below; `--help` on this tag is the
 # source of truth, and a flag missing here is drift, not a deliberate omission.
 FROM quay.io/authorizer/authorizer:2.5.3
